@@ -17,3 +17,4 @@ for (j=0; j<=i ; j++)
 }
 
 moyen = somme/i;
+Console.log("La moyen est :"+somme);
